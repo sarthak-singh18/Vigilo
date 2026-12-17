@@ -1,0 +1,5 @@
+body{margin:0;background:#f5f6fb;color:#182033;font:16px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:24px}h1{margin:0;color:#3b4cca;font-size:2.4rem}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px;border-top:2px solid #dde0ee;padding:16px 0}
+section>div{min-width:0}label{display:block;margin-bottom:8px}input{width:100%}
+button{background:#3b4cca;color:#fff;border:0;border-radius:6px;padding:12px 20px;font:inherit;cursor:pointer}
